@@ -1,0 +1,30 @@
+[run]
+source = .
+omit = 
+    tests/*
+    */tests/*
+    */__pycache__/*
+    */site-packages/*
+    setup.py
+
+[report]
+precision = 2
+show_missing = True
+skip_covered = False
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
+    @abc.abstractmethod
+    if 0:
+    if False:
+
+[html]
+directory = coverage_report
+
+[xml]
+output = coverage.xml
