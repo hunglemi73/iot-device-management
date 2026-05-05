@@ -1,7 +1,17 @@
-from datetime import datetime
+﻿from datetime import datetime
 
 
 DEFAULT_COMMANDS = [
+    {
+        "name": "Handshake",
+        "payload": {
+            "action": "handshake",
+            "clientId": "iot-device-client",
+            "protocolVersion": "1.0",
+            "timestamp": "2026-05-05T00:00:00Z",
+            "token": "auth-token-here"
+        },
+    },
     {
         "name": "Ping",
         "payload": {
